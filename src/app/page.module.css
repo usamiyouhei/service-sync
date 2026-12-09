@@ -94,6 +94,87 @@ a.secondary {
   border-color: var(--button-secondary-border);
 }
 
+.container {
+  max-width: 480px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 40px 24px;
+  text-align: center;
+
+  h1 {
+    font-size: 28px;
+    margin: 0;
+    letter-spacing: 2px;
+  }
+
+  p {
+    color: #999;
+    margin-bottom: 40px;
+  }
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  button {
+    width: 100%;
+    min-height: 130px;
+    border: none;
+    border-radius: 16px;
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+
+    transition: transform 0.1s;
+
+    &:active {
+      transform: scale(0.97);
+    }
+  }
+}
+
+.specialite {
+  background-color: #28628e;
+}
+
+.dessert {
+  background-color: #c64029;
+}
+
+.status {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #25282c;
+  border-radius: 12px;
+
+  span {
+    color: #999;
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  h2 {
+    margin: 10px 0 0;
+    font-size: 20px;
+  }
+}
+
+.reset {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border: 1px solid #555;
+  border-radius: 10px;
+  background-color: transparent;
+  color: #fff;
+  font-weight: bold;
+
+  &:active {
+    opacity: 0.7;
+  }
+}
 /* Enable hover only on non-touch devices */
 @media (hover: hover) and (pointer: fine) {
   a.primary:hover {
